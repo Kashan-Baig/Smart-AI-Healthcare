@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "deployment/frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "deployment/frontend/build" }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "deployment/frontend/$1"
+    }
+  ]
+}

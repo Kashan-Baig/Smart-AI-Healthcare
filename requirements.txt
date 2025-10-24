@@ -1,0 +1,25 @@
+# === Core ===
+flask==3.1.2
+python-dotenv==1.0.1
+requests==2.32.3
+joblib==1.5.2
+
+# === LangChain + Components ===
+langchain==0.2.14
+langchain-community==0.2.12
+langchain-groq==0.1.6
+sentence-transformers==2.2.2
+chromadb==1.2.1
+faiss-cpu==1.12.0
+tiktoken==0.7.0
+
+# === Environment / Vectorization ===
+huggingface-hub==0.24.6
+transformers==4.44.0
+
+# === Email and Utils ===
+email-validator==2.3.0
+
+bs4==0.0.2
+
+Flask-Cors== 6.0.1
